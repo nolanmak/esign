@@ -1,0 +1,7 @@
+# Your signature never belongs in this repo. setup stores it in ~/.config/esign/.
+assets/signature.png
+assets/profile.json
+*.signed.pdf
+*-signed.pdf
+__pycache__/
+.DS_Store
